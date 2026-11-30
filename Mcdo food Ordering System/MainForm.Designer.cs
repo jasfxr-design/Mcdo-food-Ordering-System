@@ -37,9 +37,10 @@
             this.menu_btn = new System.Windows.Forms.Button();
             this.label1 = new System.Windows.Forms.Label();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            this.label2 = new System.Windows.Forms.Label();
+            this.categoriesForm1 = new Mcdo_food_Ordering_System.categoriesForm();
             this.menuForm1 = new Mcdo_food_Ordering_System.menuForm();
             this.inventoryForm1 = new Mcdo_food_Ordering_System.inventoryForm();
-            this.categoriesForm1 = new Mcdo_food_Ordering_System.categoriesForm();
             this.panel1.SuspendLayout();
             this.panel2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
@@ -48,6 +49,7 @@
             // panel1
             // 
             this.panel1.BackColor = System.Drawing.Color.Gold;
+            this.panel1.Controls.Add(this.label2);
             this.panel1.Controls.Add(this.close);
             this.panel1.Location = new System.Drawing.Point(262, 0);
             this.panel1.Name = "panel1";
@@ -153,10 +155,30 @@
             this.pictureBox1.TabIndex = 0;
             this.pictureBox1.TabStop = false;
             // 
+            // label2
+            // 
+            this.label2.AutoSize = true;
+            this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label2.Location = new System.Drawing.Point(18, 5);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(188, 15);
+            this.label2.TabIndex = 2;
+            this.label2.Text = "Mcdo Food Ordering System";
+            // 
+            // categoriesForm1
+            // 
+            this.categoriesForm1.BackColor = System.Drawing.Color.Gold;
+            this.categoriesForm1.Location = new System.Drawing.Point(262, 29);
+            this.categoriesForm1.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.categoriesForm1.Name = "categoriesForm1";
+            this.categoriesForm1.Size = new System.Drawing.Size(1159, 771);
+            this.categoriesForm1.TabIndex = 4;
+            // 
             // menuForm1
             // 
             this.menuForm1.BackColor = System.Drawing.Color.Gold;
             this.menuForm1.Location = new System.Drawing.Point(262, 29);
+            this.menuForm1.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.menuForm1.Name = "menuForm1";
             this.menuForm1.Size = new System.Drawing.Size(1162, 771);
             this.menuForm1.TabIndex = 3;
@@ -165,17 +187,10 @@
             // 
             this.inventoryForm1.BackColor = System.Drawing.Color.Gold;
             this.inventoryForm1.Location = new System.Drawing.Point(262, 29);
+            this.inventoryForm1.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.inventoryForm1.Name = "inventoryForm1";
             this.inventoryForm1.Size = new System.Drawing.Size(1165, 771);
             this.inventoryForm1.TabIndex = 2;
-            // 
-            // categoriesForm1
-            // 
-            this.categoriesForm1.BackColor = System.Drawing.Color.Gold;
-            this.categoriesForm1.Location = new System.Drawing.Point(262, 29);
-            this.categoriesForm1.Name = "categoriesForm1";
-            this.categoriesForm1.Size = new System.Drawing.Size(1159, 771);
-            this.categoriesForm1.TabIndex = 4;
             // 
             // MainForm
             // 
@@ -191,6 +206,7 @@
             this.Name = "MainForm";
             this.Text = "MainForm";
             this.panel1.ResumeLayout(false);
+            this.panel1.PerformLayout();
             this.panel2.ResumeLayout(false);
             this.panel2.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
@@ -212,5 +228,6 @@
         private menuForm menuForm1;
         private System.Windows.Forms.Button categories_btn;
         private categoriesForm categoriesForm1;
+        private System.Windows.Forms.Label label2;
     }
 }

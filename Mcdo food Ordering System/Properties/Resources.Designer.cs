@@ -83,6 +83,16 @@ namespace Mcdo_food_Ordering_System.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap Menu_Chicken_500x500_1pcChickenMcDo_Plus_Rice_500 {
+            get {
+                object obj = ResourceManager.GetObject("Menu_Chicken_500x500_1pcChickenMcDo_Plus_Rice-500", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap two_hamburgers_and_french_fries_sauces_and_drinks_on_red_background_fast_food_top_view_flat_lay_with_copyspace_photo {
             get {
                 object obj = ResourceManager.GetObject("two-hamburgers-and-french-fries-sauces-and-drinks-on-red-background-fast-food-top" +
