@@ -16,7 +16,7 @@ namespace Mcdo_food_Ordering_System
     
     public partial class signupForm : Form
     {
-        string connection = @"Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=C:\Users\jasfer\OneDrive\Documents\Foodorderingsystem.mdf;Integrated Security=True;Connect Timeout=30";
+        string connection = @"Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=|DataDirectory|\Foodorderingsystem.mdf;Integrated Security=True;Connect Timeout=30";
         public signupForm()
         {
             InitializeComponent();
