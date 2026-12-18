@@ -1,15 +1,16 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Data.SqlClient;
+using System.Data.SqlTypes;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
-using System.Data.SqlClient;
 
 namespace Mcdo_food_Ordering_System
 {
     internal class categoriesList
     {
-        string connection = @"Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=C:\Users\jasfer\OneDrive\Documents\Foodorderingsystem.mdf;Integrated Security=True;Connect Timeout=30;Encrypt=False";
+        string connection = @"Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=|DataDirectory|\Foodorderingsystem.mdf;Integrated Security=True;Connect Timeout=30;Encrypt=False";
 
         public int ID { set; get; }
         public string category { set; get; }

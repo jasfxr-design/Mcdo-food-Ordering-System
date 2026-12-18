@@ -9,7 +9,7 @@ namespace Mcdo_food_Ordering_System
 {
     internal class productsList
     {
-        string connection = @"Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=C:\Users\jasfer\OneDrive\Documents\Foodorderingsystem.mdf;Integrated Security=True;Connect Timeout=30;Encrypt=False";
+        string connection = @"Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=|DataDirectory|\Foodorderingsystem.mdf;Integrated Security=True;Connect Timeout=30;Encrypt=False";
 
         public int ID { set; get; }
         public string ProductId { set; get; }
